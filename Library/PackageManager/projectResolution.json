@@ -56,6 +56,14 @@
       "version": "1.0.0",
       "source": "builtin"
     },
+    "com.unity.netcode.gameobjects@2.1.1": {
+      "name": "com.unity.netcode.gameobjects",
+      "resolvedPath": "C:\\My project (After cleanUp)\\Library\\PackageCache\\com.unity.netcode.gameobjects",
+      "fingerprint": "1c6fb4fcb67826b9c6dff53c56b94e81ef0079cd",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "2.1.1",
+      "source": "registry"
+    },
     "com.unity.render-pipelines.universal@17.0.3": {
       "name": "com.unity.render-pipelines.universal",
       "resolvedPath": "C:\\My project (After cleanUp)\\Library\\PackageCache\\com.unity.render-pipelines.universal",
@@ -332,6 +340,22 @@
       "version": "17.0.3",
       "source": "builtin"
     },
+    "com.unity.transport@2.3.0": {
+      "name": "com.unity.transport",
+      "resolvedPath": "C:\\My project (After cleanUp)\\Library\\PackageCache\\com.unity.transport",
+      "fingerprint": "ac326714c1709ed1bffcf14fc375314346e8e665",
+      "editorCompatibility": "2022.3.0a1",
+      "version": "2.3.0",
+      "source": "registry"
+    },
+    "com.unity.nuget.mono-cecil@1.11.4": {
+      "name": "com.unity.nuget.mono-cecil",
+      "resolvedPath": "C:\\My project (After cleanUp)\\Library\\PackageCache\\com.unity.nuget.mono-cecil",
+      "fingerprint": "d6f9955a5d5f84d45442ff1ad0fb694cc6e2fd62",
+      "editorCompatibility": "2018.4.0a1",
+      "version": "1.11.4",
+      "source": "registry"
+    },
     "com.unity.searcher@4.9.2": {
       "name": "com.unity.searcher",
       "resolvedPath": "C:\\My project (After cleanUp)\\Library\\PackageCache\\com.unity.searcher",
@@ -371,14 +395,6 @@
       "editorCompatibility": "2023.3.0b1",
       "version": "1.0.1",
       "source": "builtin"
-    },
-    "com.unity.nuget.mono-cecil@1.11.4": {
-      "name": "com.unity.nuget.mono-cecil",
-      "resolvedPath": "C:\\My project (After cleanUp)\\Library\\PackageCache\\com.unity.nuget.mono-cecil",
-      "fingerprint": "d6f9955a5d5f84d45442ff1ad0fb694cc6e2fd62",
-      "editorCompatibility": "2018.4.0a1",
-      "version": "1.11.4",
-      "source": "registry"
     },
     "com.unity.test-framework.performance@3.0.3": {
       "name": "com.unity.test-framework.performance",
