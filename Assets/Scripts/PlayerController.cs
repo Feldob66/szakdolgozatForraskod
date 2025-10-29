@@ -7,18 +7,21 @@ public class PlayerController : MonoBehaviour
 {
 
     [Header("Trajectory Settings")]
-    [SerializeField] private float maxPullDistance = 3f;
+    [SerializeField] private float maxPullDistance = 3f; // OK
     private const float SHOT_POWER = 3.6f;
     private const float BOUNCE_MULTIPLIER = 0.5f;
     private const float MAX_BOUNCE_FORCE = 6f;
     private const float MIN_BOUNCE_SPEED = 0.5f;
-    private const float GROUND_FRICTION = 0.85f;
+    private const float GROUND_FRICTION = 0.95f;
     private const float MIN_LAUNCH_ANGLE = 20f;
     private const float MAX_LAUNCH_ANGLE = 45f;
     private const float TRAJECTORY_TIME_STEP = 0.1f;
     private const int MAX_BOUNCES = 3;
     private static readonly Color PLAYER_1_COLOR = new Color(1f, 0.647f, 0f, 1f); // Orange (FFA500)
     private static readonly Color PLAYER_2_COLOR = Color.green;
+    public bool HasCompletedHole = false;
+    private Vector3 originalStartPosition;
+
 
     // Visual Prediction Parameters
     [Header("Prediction Visuals")]
@@ -29,7 +32,7 @@ public class PlayerController : MonoBehaviour
 
     // Movement and Game State Parameters
     [Header("Movement Settings")]
-    [SerializeField] private float stopVelocity = 0.05f;
+    [SerializeField] private float stopVelocity = 0.02f;
 
     // Core Game Components
     private Rigidbody rb;
@@ -43,7 +46,7 @@ public class PlayerController : MonoBehaviour
     public int playerIndex;
     private bool isIdle = true;
     private bool isAiming;
-    private bool isMyTurn;
+    public bool isMyTurn;
     private float screenHalf;
 
     // Trajectory and Aiming Variables
@@ -53,7 +56,7 @@ public class PlayerController : MonoBehaviour
     private Vector3 pullStartPoint;
     private Vector3 lastValidPosition;
     private int shotCount;
-    public int ShotCount => shotCount;
+    public int ShotCount { get { return shotCount; } }
 
     void Start()
     {
@@ -147,28 +150,16 @@ public class PlayerController : MonoBehaviour
 
     private Vector3 CalculateBounceVelocity(Vector3 incomingVelocity, Vector3 normal)
     {
-        // Get the current speed before reflection
-        float currentSpeed = incomingVelocity.magnitude;
-
-        // Calculate basic reflection
         Vector3 reflection = Vector3.Reflect(incomingVelocity, normal);
-        reflection = reflection.normalized;
-
-        if (normal.y > 0.5f)  // Ground bounce
-        {
-            // Maintain more horizontal momentum on ground bounces
-            return reflection * (currentSpeed * BOUNCE_MULTIPLIER);
-        }
-        else  // Wall bounce
-        {
-            // For wall bounces, maintain the exact same speed but reflected
-            // Just flip the direction based on the normal
-            Vector3 bounceDirection = reflection;
-            bounceDirection.y = Mathf.Max(bounceDirection.y, 0.1f);
-            bounceDirection = bounceDirection.normalized;
-            return bounceDirection * (currentSpeed * BOUNCE_MULTIPLIER);
-        }
+        float angleWithUp = Vector3.Angle(normal, Vector3.up);
+        float multiplier = BOUNCE_MULTIPLIER;
+        // Boost plinko wall bounces
+        if (angleWithUp > 85f) multiplier *= 1.2f;
+        float currentSpeed = incomingVelocity.magnitude;
+        return reflection.normalized * (currentSpeed * multiplier);
+        // No Y flattening; ramps work naturally.
     }
+
 
     private void DrawLine(Vector3 targetPoint)
     {
@@ -230,7 +221,21 @@ public class PlayerController : MonoBehaviour
 
     private void OnMouseDown()
     {
-        if (isIdle && isMyTurn && IsMouseInPlayerScreen())
+        // Ensure mouse is on our half of split screen
+        float normalizedMouseX = Input.mousePosition.x / Screen.width;
+        if ((playerIndex == 0 && normalizedMouseX > 0.5f) ||
+            (playerIndex == 1 && normalizedMouseX < 0.5f))
+        {
+            // Not on our side, don't allow aiming
+            return;
+        }
+
+        // Only allow aiming if:
+        // - This ball is the current player's turn
+        // - Not completed
+        // - Shots left
+        // - Balls stopped
+        if (isMyTurn && !HasCompletedHole && shotCount < 13 && AreBothBallsStopped())
         {
             isAiming = true;
             pullStartPoint = transform.position;
@@ -242,19 +247,15 @@ public class PlayerController : MonoBehaviour
     private bool AreBothBallsStopped()
     {
         PlayerController[] players = FindObjectsByType<PlayerController>(FindObjectsSortMode.None);
-
-        // Check if players array is null or empty
         if (players == null || players.Length == 0)
             return false;
 
-        // Filter out any null players
-        var validPlayers = players.Where(player => player != null && player.rb != null);
+        var validPlayers = players.Where(player => player != null && player.rb != null && !player.HasCompletedHole && player.shotCount < 13);
 
-        // Check if there are at least two valid players
-        if (validPlayers.Count() < 2)
-            return false;
+        // Only consider balls still in play
+        if (!validPlayers.Any())
+            return true; // All done!
 
-        // Check if all valid players have stopped
         return validPlayers.All(player => player.rb.linearVelocity.magnitude < stopVelocity);
     }
 
@@ -326,6 +327,17 @@ public class PlayerController : MonoBehaviour
             }
         }
     }
+    public void ResetForNewHole()
+    {
+        shotCount = 0;
+        HasCompletedHole = false;
+        isMyTurn = (playerIndex == 0); // Or whichever logic starts the new round
+        transform.position = originalStartPosition;
+        gameObject.SetActive(true); // <- Important to show the ball!
+        rb.linearVelocity = Vector3.zero;
+        rb.angularVelocity = Vector3.zero;
+        // Optionally reset color, UI, etc.
+    }
     private void Awake()
     {
         // Create unique material instances for each ball
@@ -362,6 +374,10 @@ public class PlayerController : MonoBehaviour
         }
 
         return bouncePositions;
+    }
+    public void SaveStartPosition()
+    {
+        originalStartPosition = transform.position;
     }
 
     private void Shoot(Vector3 shotVector)
@@ -401,11 +417,43 @@ public class PlayerController : MonoBehaviour
 
     void SwapTurns()
     {
-        PlayerController[] players = FindObjectsByType<PlayerController>(FindObjectsSortMode.None);
-        foreach (var player in players)
+        var players = FindObjectsByType<PlayerController>(FindObjectsSortMode.None);
+        // 1. Find who currently has the turn.
+        int currentPlayerIdx = -1;
+        for (int i = 0; i < players.Length; ++i)
         {
-            player.isMyTurn = !player.isMyTurn;
+            if (players[i].isMyTurn)
+            {
+                currentPlayerIdx = i;
+                break;
+            }
         }
+
+        // 2. Clear all turns.
+        foreach (var player in players)
+            player.isMyTurn = false;
+
+        // 3. Try to pass to the other (unfinished) player.
+        int nextIdx = -1;
+        for (int i = 1; i <= players.Length; ++i)
+        {
+            // You loop through remaining players in order after the current one, wrapping around.
+            int testIdx = (currentPlayerIdx + i) % players.Length;
+            var candidate = players[testIdx];
+            if (!candidate.HasCompletedHole && candidate.ShotCount < 13)
+            {
+                nextIdx = testIdx;
+                break;
+            }
+        }
+
+        if (nextIdx != -1)
+        {
+            players[nextIdx].isMyTurn = true;
+            // (Optional: visual/UI feedback here)
+        }
+        // If nextIdx stays -1, that means nobody can move, and your full "end game" code should trigger
+        // using your scoreboard/gameover logic (should already be handled elsewhere).
     }
     private void CheckLoseOrNextTurn()
     {
@@ -416,7 +464,7 @@ public class PlayerController : MonoBehaviour
         if (hole != null && !hole.HasSomeoneWon)
         {
             // Ellenõrizzük, hogy mindkét játékos túllépte-e a lövésszámot
-            bool allPlayersExceededShots = players.All(p => p.shotCount >= 13);
+            bool allPlayersExceededShots = players.All(p => p.ShotCount >= 13);
 
             // Ellenõrizzük, hogy egyik labda sincs a lyukban
             bool noBallInHole = true;
@@ -475,34 +523,11 @@ public class PlayerController : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        // Check if the collided object has the "Hole" tag
-        if (other.CompareTag("Hole") && !FindFirstObjectByType<VortexHole>().HasSomeoneWon)
+        if (other.CompareTag("Hole") && !HasCompletedHole)
         {
-            // Ensure we haven't used too many shots
-            if (shotCount < 13)
-            {
-                // Disable other players
-                PlayerController[] players = FindObjectsByType<PlayerController>(FindObjectsSortMode.None);
-
-                // Ensure we have a menu controller
-                if (menuController == null)
-                {
-                    menuController = GameObject.Find("Canvas").GetComponent<MenuController>();
-                }
-
-                if (menuController != null)
-                {
-                    // who won
-                    menuController.WinGame(playerIndex);
-                }
-
-                // Disable all players
-                foreach (var player in players)
-                {
-                    player.gameObject.SetActive(false);
-                }
-                FindFirstObjectByType<VortexHole>().HasSomeoneWon = true;
-            }
+            HasCompletedHole = true;
+            gameObject.SetActive(false); // Hide this ball if desired
+            CheckShowScoreboard();
         }
     }
 
@@ -522,6 +547,18 @@ public class PlayerController : MonoBehaviour
         if (AreBothBallsStopped())
         {
             CheckLoseOrNextTurn();
+        }
+    }
+    void CheckShowScoreboard()
+    {
+        var players = FindObjectsByType<PlayerController>(FindObjectsSortMode.None);
+        bool allDone = players.All(p => p.HasCompletedHole || p.shotCount >= 13);
+
+        if (allDone)
+        {
+            if (menuController == null)
+                menuController = GameObject.Find("Canvas").GetComponent<MenuController>();
+            menuController.ShowScoreboard();
         }
     }
 
@@ -576,31 +613,18 @@ public class PlayerController : MonoBehaviour
     }
     private Vector3 CalculateInitialVelocity(Vector3 direction, float power)
     {
-        // Ball mass calculation
         float ballMass = rb.mass;
-
-        // Fixed launch angle calculation
-        float angleInDegrees = Mathf.Lerp(MIN_LAUNCH_ANGLE, MAX_LAUNCH_ANGLE,
-            Mathf.Clamp01(power / maxPullDistance));
-        float angleInRadians = angleInDegrees * Mathf.Deg2Rad;
-
-        // Normalize direction to prevent unexpected scaling
-        Vector3 normalizedDirection = direction.normalized;
-
-        // Calculate horizontal and vertical components
+        Vector3 flatDirection = new Vector3(direction.x, 0f, direction.z).normalized;
         float powerMultiplier = SHOT_POWER / ballMass / 2f;
-
-        return new Vector3(
-            normalizedDirection.x * power * powerMultiplier,
-            Mathf.Sin(angleInRadians) * power * powerMultiplier,
-            normalizedDirection.z * power * powerMultiplier
-        );
+        return flatDirection * power * powerMultiplier;
+        // Remove vertical launch, only ground shots.
     }
     private Vector3 CalculateArcPoint(Vector3 start, Vector3 velocity, float time)
     {
-        float gravity = Physics.gravity.y;
-        return start + velocity * time + 0.5f * new Vector3(0, gravity, 0) * time * time;
+        // Use the full velocity vector and gravity for ramps/slopes
+        return start + velocity * time + 0.5f * Physics.gravity * time * time;
     }
+
 
     void Respawn()
     {

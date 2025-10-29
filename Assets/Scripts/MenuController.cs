@@ -68,7 +68,20 @@ public class MenuController : MonoBehaviour
             }
         }
     }
-
+    public void ShowScoreboard()
+    {
+        if (endPanel != null)
+        {
+            endPanel.SetActive(true);
+            string scoreboardText = "";
+            var players = FindObjectsByType<PlayerController>(FindObjectsSortMode.None);
+            foreach (var player in players)
+            {
+                scoreboardText += $"Player {player.playerIndex + 1}: {player.ShotCount} shots\n";
+            }
+            endPanel.transform.GetChild(0).GetComponent<Text>().text = scoreboardText;
+        }
+    }
     public void UnPause()
     {
         if (pauseUI == null || pauseUI.Length < 2) return;
@@ -167,6 +180,21 @@ public class MenuController : MonoBehaviour
         {
             countText[playerIndex].text = "Shots: " + count.ToString();
         }
+    }
+    public void StartNextHole()
+    {
+        var players = FindObjectsByType<PlayerController>(FindObjectsSortMode.None);
+        foreach (var player in players)
+        {
+            player.ResetForNewHole();
+        }
+
+        if (endPanel != null)
+            endPanel.SetActive(false);
+
+        // Reset shot counter UI as well (if you have it)
+        AddCountText(0, 0);
+        AddCountText(1, 0);
     }
 
     public void QuitGame()

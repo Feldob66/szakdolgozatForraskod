@@ -1,13 +1,13 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+
 public class InitialSpawn : MonoBehaviour
 {
     public GameObject prefab;
-    // Start is called
     void Start()
     {
-        var player1 = PlayerInput.Instantiate(prefab, 0, "WASD", 0, Keyboard.current);
-        var player2 = PlayerInput.Instantiate(prefab, 1, "Arrows", 1, Keyboard.current);
+        var player1 = PlayerInput.Instantiate(prefab, 0, "WASD", 0, Keyboard.current); // Left, Orange
+        var player2 = PlayerInput.Instantiate(prefab, 1, "Arrows", 1, Keyboard.current); // Right, Green
 
         // Position players
         player1.transform.position = new Vector3(-2, 0.5f, 0);
@@ -17,7 +17,7 @@ public class InitialSpawn : MonoBehaviour
         Camera camera1 = player1.transform.parent.GetChild(1).GetComponent<Camera>();
         Camera camera2 = player2.transform.parent.GetChild(1).GetComponent<Camera>();
 
-        // Split screen
+        // Split screen setup
         camera1.rect = new Rect(0, 0, 0.5f, 1);
         camera2.rect = new Rect(0.5f, 0, 0.5f, 1);
 
@@ -29,11 +29,22 @@ public class InitialSpawn : MonoBehaviour
         camera1.transform.rotation = cameraRotation;
         camera2.transform.rotation = cameraRotation;
 
+        // In InitialSpawn.cs, after you move them:
+        player1.GetComponent<PlayerController>().SaveStartPosition();
+        player2.GetComponent<PlayerController>().SaveStartPosition();
+
         // Audio listener setup
         camera1.GetComponent<AudioListener>().enabled = false;
 
-        // Set player indexes
-        player1.GetComponent<PlayerController>().playerIndex = 0;
-        player2.GetComponent<PlayerController>().playerIndex = 1;
+        // Set player indices and initial turn
+        var pc1 = player1.GetComponent<PlayerController>();
+        var pc2 = player2.GetComponent<PlayerController>();
+
+        pc1.playerIndex = 0; // Orange, left
+        pc2.playerIndex = 1; // Green, right
+
+        // Reset their state (optional safety)
+        pc1.isMyTurn = true;
+        pc2.isMyTurn = false;
     }
 }

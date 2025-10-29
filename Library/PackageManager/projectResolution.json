@@ -64,6 +64,14 @@
       "version": "2.1.1",
       "source": "registry"
     },
+    "com.unity.nuget.newtonsoft-json@3.2.1": {
+      "name": "com.unity.nuget.newtonsoft-json",
+      "resolvedPath": "C:\\My project (After cleanUp)\\Library\\PackageCache\\com.unity.nuget.newtonsoft-json",
+      "fingerprint": "74deb55db2a0c29ddfda576608bcb86abbd13ee6",
+      "editorCompatibility": "2018.4.0a1",
+      "version": "3.2.1",
+      "source": "registry"
+    },
     "com.unity.postprocessing@3.4.0": {
       "name": "com.unity.postprocessing",
       "resolvedPath": "C:\\My project (After cleanUp)\\Library\\PackageCache\\com.unity.postprocessing",

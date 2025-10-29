@@ -151,6 +151,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 8551910791680215075}
+  sensitivity: 5
 --- !u!1 &4951541549734920611
 GameObject:
   m_ObjectHideFlags: 0
@@ -651,7 +652,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8551910791680215075}
   serializedVersion: 4
-  m_Mass: 0.45
+  m_Mass: 0.36
   m_Drag: 0.05
   m_AngularDrag: 0.2
   m_CenterOfMass: {x: 0, y: 1, z: 0}
@@ -677,7 +678,7 @@ SphereCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8551910791680215075}
-  m_Material: {fileID: 13400000, guid: 29fb45769be171c479a0f200c0a9ffbc, type: 2}
+  m_Material: {fileID: 13400000, guid: 2e11a145ef1f7f14b8e19d1d0f7d48ee, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
