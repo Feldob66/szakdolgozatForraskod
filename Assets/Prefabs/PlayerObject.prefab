@@ -705,12 +705,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   maxPullDistance: 10
+  HasCompletedHole: 0
+  currentHole: 0
   dotCount: 20
   trajectoryPointPrefab: {fileID: 5886907864079181136}
   powerLineRenderer: {fileID: 7973810709276116206}
   lineRenderer: {fileID: 3307622408282052102}
   stopVelocity: 0.36
   playerIndex: 0
+  isMyTurn: 0
+  shotCount: 0
 --- !u!114 &8349111904993120971
 MonoBehaviour:
   m_ObjectHideFlags: 0

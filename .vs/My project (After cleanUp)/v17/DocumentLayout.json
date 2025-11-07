@@ -3,24 +3,48 @@
   "WorkspaceRootPath": "C:\\My project (After cleanUp)\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|c:\\my project (after cleanup)\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|C:\\My project (After cleanUp)\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|c:\\my project (after cleanup)\\assets\\scripts\\turndisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\turndisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|C:\\My project (After cleanUp)\\assets\\scripts\\initialspawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\initialspawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|C:\\My project (After cleanUp)\\assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|C:\\My project (After cleanUp)\\assets\\scripts\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|C:\\My project (After cleanUp)\\assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|c:\\my project (after cleanup)\\assets\\scripts\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|c:\\my project (after cleanup)\\assets\\scripts\\lineforce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\lineforce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|C:\\My project (After cleanUp)\\assets\\scripts\\initialspawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\initialspawn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|C:\\My project (After cleanUp)\\assets\\scripts\\turndisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\turndisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|C:\\My project (After cleanUp)\\assets\\scripts\\vortexhole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\vortexhole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|C:\\My project (After cleanUp)\\assets\\scripts\\scorehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\scorehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|C:\\My project (After cleanUp)\\assets\\scripts\\rotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\rotator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|c:\\my project (after cleanup)\\assets\\scripts\\mapbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4C56DB7-D115-C083-714E-6951F0CE58B9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mapbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,44 +54,85 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\My project (After cleanUp)\\Assets\\Scripts\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy.cs",
+              "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:14:00.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LineForce.cs",
+              "DocumentMoniker": "C:\\My project (After cleanUp)\\Assets\\Scripts\\LineForce.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LineForce.cs",
+              "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\LineForce.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LineForce.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAwwHYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T11:12:22.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ScoreHandler.cs",
+              "DocumentMoniker": "C:\\My project (After cleanUp)\\Assets\\Scripts\\ScoreHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ScoreHandler.cs",
+              "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\ScoreHandler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ScoreHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T14:57:18.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VortexHole.cs",
+              "DocumentMoniker": "C:\\My project (After cleanUp)\\Assets\\Scripts\\VortexHole.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VortexHole.cs",
+              "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\VortexHole.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VortexHole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:10:41.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "TurnDisplay.cs",
               "DocumentMoniker": "C:\\My project (After cleanUp)\\Assets\\Scripts\\TurnDisplay.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\TurnDisplay.cs",
               "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\TurnDisplay.cs",
               "RelativeToolTip": "Assets\\Scripts\\TurnDisplay.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-29T11:20:48.296Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "InitialSpawn.cs",
               "DocumentMoniker": "C:\\My project (After cleanUp)\\Assets\\Scripts\\InitialSpawn.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\InitialSpawn.cs",
               "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\InitialSpawn.cs",
               "RelativeToolTip": "Assets\\Scripts\\InitialSpawn.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCEAAABFAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-25T20:27:30.167Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MenuController.cs",
-              "DocumentMoniker": "C:\\My project (After cleanUp)\\Assets\\Scripts\\MenuController.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\MenuController.cs",
-              "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\MenuController.cs",
-              "RelativeToolTip": "Assets\\Scripts\\MenuController.cs",
-              "ViewState": "AgIAALIAAAAAAAAAAAAwwLYAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-25T18:39:09.569Z"
+              "WhenOpened": "2025-10-25T20:27:30.167Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -77,22 +142,62 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
               "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\PlayerController.cs",
               "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
-              "ViewState": "AgIAAJQBAAAAAAAAAIAwwKEBAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPkBAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-08T15:23:41.528Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "C:\\My project (After cleanUp)\\Assets\\Scripts\\MenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MenuController.cs",
+              "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\MenuController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MenuController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwA4AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:39:09.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "CameraController.cs",
               "DocumentMoniker": "C:\\My project (After cleanUp)\\Assets\\Scripts\\CameraController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\CameraController.cs",
               "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\CameraController.cs",
               "RelativeToolTip": "Assets\\Scripts\\CameraController.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAwwDUAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAYwFwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T14:55:29.162Z"
+              "WhenOpened": "2025-10-08T14:55:29.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Rotator.cs",
+              "DocumentMoniker": "C:\\My project (After cleanUp)\\Assets\\Scripts\\Rotator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Rotator.cs",
+              "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\Rotator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Rotator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T18:41:56.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MapBuilder.cs",
+              "DocumentMoniker": "C:\\My project (After cleanUp)\\Assets\\Scripts\\MapBuilder.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MapBuilder.cs",
+              "ToolTip": "C:\\My project (After cleanUp)\\Assets\\Scripts\\MapBuilder.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MapBuilder.cs",
+              "ViewState": "AgIAAAMCAAAAAAAAAAAowAwCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T18:54:13.96Z",
+              "EditorCaption": ""
             }
           ]
         }
