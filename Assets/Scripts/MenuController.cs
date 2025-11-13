@@ -8,6 +8,8 @@ using UnityEngine.UI;
 
 public class MenuController : MonoBehaviour
 {
+    public GameObject mainPanel;
+    public GameObject rulesPanel;
     public GameObject endPanel;
     public Text[] countText;
     public GameObject[] pauseUI;
@@ -116,6 +118,31 @@ public class MenuController : MonoBehaviour
             }
         }
         RerollOptions();
+    }
+
+    public void ReturnFromRules()
+    {
+        //hide rules panel, show main panel
+        if (rulesPanel != null)
+            {
+            rulesPanel.SetActive(false);
+        }
+        if (mainPanel != null)
+        {
+            mainPanel.SetActive(true);
+        }
+    }
+    public void ShowRules()
+    {
+        //hide main panel, show rules panel
+        if (mainPanel != null)
+        {
+            mainPanel.SetActive(false);
+        }
+        if (rulesPanel != null)
+        {
+            rulesPanel.SetActive(true);
+        }
     }
 
     public void TransitionScene(int level)

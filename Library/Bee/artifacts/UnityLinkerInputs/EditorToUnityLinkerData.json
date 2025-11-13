@@ -28,8 +28,18 @@
             "fullManagedTypeName": "",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
+        },
+        {
+            "managedAssemblyName": "Assembly-CSharp.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "Enemy",
+            "moduleName": "",
+            "usedInScenes": []
         },
         {
             "managedAssemblyName": "",
@@ -37,7 +47,10 @@
             "fullManagedTypeName": "",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -48,13 +61,37 @@
             "usedInScenes": []
         },
         {
+            "managedAssemblyName": "Assembly-CSharp.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "InitialSpawn",
+            "moduleName": "",
+            "usedInScenes": []
+        },
+        {
             "managedAssemblyName": "",
             "nativeClass": "LevelGameManager",
             "fullManagedTypeName": "",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
+        },
+        {
+            "managedAssemblyName": "Assembly-CSharp.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "MapBuilder",
+            "moduleName": "",
+            "usedInScenes": []
+        },
+        {
+            "managedAssemblyName": "Assembly-CSharp.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "MenuController",
+            "moduleName": "",
+            "usedInScenes": []
         },
         {
             "managedAssemblyName": "",
@@ -69,7 +106,10 @@
             "fullManagedTypeName": "",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -85,7 +125,10 @@
             "fullManagedTypeName": "",
             "moduleName": "AI",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -99,13 +142,6 @@
             "managedAssemblyName": "Assembly-CSharp.dll",
             "nativeClass": "",
             "fullManagedTypeName": "PlayerController",
-            "moduleName": "",
-            "usedInScenes": []
-        },
-        {
-            "managedAssemblyName": "Assembly-CSharp.dll",
-            "nativeClass": "",
-            "fullManagedTypeName": "Readme",
             "moduleName": "",
             "usedInScenes": []
         },
@@ -131,6 +167,13 @@
             "usedInScenes": []
         },
         {
+            "managedAssemblyName": "Assembly-CSharp.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "ScoreHandler",
+            "moduleName": "",
+            "usedInScenes": []
+        },
+        {
             "managedAssemblyName": "",
             "nativeClass": "ShaderNameRegistry",
             "fullManagedTypeName": "",
@@ -142,6 +185,13 @@
             "nativeClass": "StreamingManager",
             "fullManagedTypeName": "",
             "moduleName": "Streaming",
+            "usedInScenes": []
+        },
+        {
+            "managedAssemblyName": "Unity.TextMeshPro.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "TMPro.TextMeshProUGUI",
+            "moduleName": "",
             "usedInScenes": []
         },
         {
@@ -180,6 +230,34 @@
             "usedInScenes": []
         },
         {
+            "managedAssemblyName": "Assembly-CSharp.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "TurnDisplay",
+            "moduleName": "",
+            "usedInScenes": []
+        },
+        {
+            "managedAssemblyName": "Unity.Netcode.Runtime.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "Unity.Netcode.Components.NetworkTransform",
+            "moduleName": "",
+            "usedInScenes": []
+        },
+        {
+            "managedAssemblyName": "Unity.Netcode.Runtime.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "Unity.Netcode.NetworkObject",
+            "moduleName": "",
+            "usedInScenes": []
+        },
+        {
+            "managedAssemblyName": "Unity.Netcode.Runtime.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "Unity.Netcode.NetworkPrefabsList",
+            "moduleName": "",
+            "usedInScenes": []
+        },
+        {
             "managedAssemblyName": "UnityEngine.dll",
             "nativeClass": "AudioManager",
             "fullManagedTypeName": "UnityEditor.AudioManager",
@@ -206,7 +284,10 @@
             "fullManagedTypeName": "UnityEditor.MonoScript",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -246,11 +327,47 @@
         },
         {
             "managedAssemblyName": "UnityEngine.dll",
+            "nativeClass": "AudioResource",
+            "fullManagedTypeName": "UnityEngine.Audio.AudioResource",
+            "moduleName": "Audio",
+            "usedInScenes": [
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
+            ]
+        },
+        {
+            "managedAssemblyName": "UnityEngine.dll",
+            "nativeClass": "SampleClip",
+            "fullManagedTypeName": "UnityEngine.Audio.AudioResource",
+            "moduleName": "Audio",
+            "usedInScenes": [
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
+            ]
+        },
+        {
+            "managedAssemblyName": "UnityEngine.dll",
             "nativeClass": "AudioBehaviour",
             "fullManagedTypeName": "UnityEngine.AudioBehaviour",
             "moduleName": "Audio",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
+            ]
+        },
+        {
+            "managedAssemblyName": "UnityEngine.dll",
+            "nativeClass": "AudioClip",
+            "fullManagedTypeName": "UnityEngine.AudioClip",
+            "moduleName": "Audio",
+            "usedInScenes": [
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -259,7 +376,21 @@
             "fullManagedTypeName": "UnityEngine.AudioListener",
             "moduleName": "Audio",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
+            ]
+        },
+        {
+            "managedAssemblyName": "UnityEngine.dll",
+            "nativeClass": "AudioSource",
+            "fullManagedTypeName": "UnityEngine.AudioSource",
+            "moduleName": "Audio",
+            "usedInScenes": [
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -268,7 +399,10 @@
             "fullManagedTypeName": "UnityEngine.Behaviour",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -277,7 +411,7 @@
             "fullManagedTypeName": "UnityEngine.BoxCollider",
             "moduleName": "Physics",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MiniGame.unity"
             ]
         },
         {
@@ -286,7 +420,10 @@
             "fullManagedTypeName": "UnityEngine.Camera",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -295,7 +432,10 @@
             "fullManagedTypeName": "UnityEngine.Canvas",
             "moduleName": "UI",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -304,7 +444,20 @@
             "fullManagedTypeName": "UnityEngine.CanvasRenderer",
             "moduleName": "UI",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
+            ]
+        },
+        {
+            "managedAssemblyName": "UnityEngine.dll",
+            "nativeClass": "CapsuleCollider",
+            "fullManagedTypeName": "UnityEngine.CapsuleCollider",
+            "moduleName": "Physics",
+            "usedInScenes": [
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -313,7 +466,9 @@
             "fullManagedTypeName": "UnityEngine.Collider",
             "moduleName": "Physics",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -322,7 +477,10 @@
             "fullManagedTypeName": "UnityEngine.Component",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -338,7 +496,10 @@
             "fullManagedTypeName": "UnityEngine.Cubemap",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -361,7 +522,10 @@
             "fullManagedTypeName": "UnityEngine.Font",
             "moduleName": "TextRendering",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -370,7 +534,10 @@
             "fullManagedTypeName": "UnityEngine.GameObject",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -404,6 +571,13 @@
         {
             "managedAssemblyName": "Unity.InputSystem.dll",
             "nativeClass": "",
+            "fullManagedTypeName": "UnityEngine.InputSystem.PlayerInput",
+            "moduleName": "",
+            "usedInScenes": []
+        },
+        {
+            "managedAssemblyName": "Unity.InputSystem.dll",
+            "nativeClass": "",
             "fullManagedTypeName": "UnityEngine.InputSystem.RemoteInputPlayerConnection",
             "moduleName": "",
             "usedInScenes": []
@@ -421,7 +595,10 @@
             "fullManagedTypeName": "UnityEngine.Light",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -430,7 +607,21 @@
             "fullManagedTypeName": "UnityEngine.LightmapSettings",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
+            ]
+        },
+        {
+            "managedAssemblyName": "UnityEngine.dll",
+            "nativeClass": "LineRenderer",
+            "fullManagedTypeName": "UnityEngine.LineRenderer",
+            "moduleName": "Core",
+            "usedInScenes": [
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -439,7 +630,10 @@
             "fullManagedTypeName": "UnityEngine.Material",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -448,7 +642,9 @@
             "fullManagedTypeName": "UnityEngine.Mesh",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -457,7 +653,9 @@
             "fullManagedTypeName": "UnityEngine.MeshCollider",
             "moduleName": "Physics",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -466,7 +664,9 @@
             "fullManagedTypeName": "UnityEngine.MeshFilter",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -475,7 +675,9 @@
             "fullManagedTypeName": "UnityEngine.MeshRenderer",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -484,7 +686,10 @@
             "fullManagedTypeName": "UnityEngine.MonoBehaviour",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -493,7 +698,21 @@
             "fullManagedTypeName": "UnityEngine.Object",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
+            ]
+        },
+        {
+            "managedAssemblyName": "UnityEngine.dll",
+            "nativeClass": "PhysicsMaterial",
+            "fullManagedTypeName": "UnityEngine.PhysicsMaterial",
+            "moduleName": "Physics",
+            "usedInScenes": [
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -509,7 +728,10 @@
             "fullManagedTypeName": "UnityEngine.RectTransform",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -518,7 +740,9 @@
             "fullManagedTypeName": "UnityEngine.Renderer",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -954,7 +1178,19 @@
             "fullManagedTypeName": "UnityEngine.RenderSettings",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
+            ]
+        },
+        {
+            "managedAssemblyName": "UnityEngine.dll",
+            "nativeClass": "RenderTexture",
+            "fullManagedTypeName": "UnityEngine.RenderTexture",
+            "moduleName": "Core",
+            "usedInScenes": [
+                "Assets/Scenes/Track 1.unity"
             ]
         },
         {
@@ -963,7 +1199,9 @@
             "fullManagedTypeName": "UnityEngine.Rigidbody",
             "moduleName": "Physics",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -972,7 +1210,10 @@
             "fullManagedTypeName": "UnityEngine.Shader",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -981,7 +1222,9 @@
             "fullManagedTypeName": "UnityEngine.SphereCollider",
             "moduleName": "Physics",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -990,7 +1233,10 @@
             "fullManagedTypeName": "UnityEngine.Sprite",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -999,7 +1245,10 @@
             "fullManagedTypeName": "UnityEngine.TextAsset",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -1008,7 +1257,10 @@
             "fullManagedTypeName": "UnityEngine.Texture",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -1017,7 +1269,10 @@
             "fullManagedTypeName": "UnityEngine.Texture2D",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -1026,7 +1281,10 @@
             "fullManagedTypeName": "UnityEngine.Transform",
             "moduleName": "Core",
             "usedInScenes": [
-                "Assets/Scenes/SampleScene.unity"
+                "Assets/Scenes/MainMenu.unity",
+                "Assets/Scenes/MiniGame.unity",
+                "Assets/Scenes/Track 1.unity",
+                "Assets/Scenes/Track.unity"
             ]
         },
         {
@@ -1088,6 +1346,20 @@
         {
             "managedAssemblyName": "UnityEngine.UI.dll",
             "nativeClass": "",
+            "fullManagedTypeName": "UnityEngine.UI.RawImage",
+            "moduleName": "",
+            "usedInScenes": []
+        },
+        {
+            "managedAssemblyName": "UnityEngine.UI.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "UnityEngine.UI.RectMask2D",
+            "moduleName": "",
+            "usedInScenes": []
+        },
+        {
+            "managedAssemblyName": "UnityEngine.UI.dll",
+            "nativeClass": "",
             "fullManagedTypeName": "UnityEngine.UI.Scrollbar",
             "moduleName": "",
             "usedInScenes": []
@@ -1117,6 +1389,13 @@
             "managedAssemblyName": "UnityEngine.UI.dll",
             "nativeClass": "",
             "fullManagedTypeName": "UnityEngine.UI.VerticalLayoutGroup",
+            "moduleName": "",
+            "usedInScenes": []
+        },
+        {
+            "managedAssemblyName": "Assembly-CSharp.dll",
+            "nativeClass": "",
+            "fullManagedTypeName": "VortexHole",
             "moduleName": "",
             "usedInScenes": []
         }

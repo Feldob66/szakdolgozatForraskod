@@ -19,6 +19,7 @@ public class PlayerController : MonoBehaviour
     private const int MAX_BOUNCES = 3;
     private static readonly Color PLAYER_1_COLOR = new Color(1f, 0.647f, 0f, 1f); // Orange (FFA500)
     private static readonly Color PLAYER_2_COLOR = Color.green;
+    private IBounceStrategy bounceStrategy;
 
     // === Game State Tracking ===
     public bool HasCompletedHole = false;
@@ -66,6 +67,7 @@ public class PlayerController : MonoBehaviour
         pop = GetComponent<AudioSource>();
         rb = GetComponent<Rigidbody>();
         Mesh ballMesh = GetComponent<MeshFilter>().mesh;
+        bounceStrategy = new DefaultBounceStrategy();
 
         // Collider and physics center
         GetComponent<SphereCollider>().center = ballMesh.bounds.center;
@@ -131,6 +133,7 @@ public class PlayerController : MonoBehaviour
     }
 
     // Bounce physics for wall/plinko, wall boost
+    /*
     private Vector3 CalculateBounceVelocity(Vector3 incomingVelocity, Vector3 normal)
     {
         Vector3 reflection = Vector3.Reflect(incomingVelocity, normal);
@@ -139,6 +142,10 @@ public class PlayerController : MonoBehaviour
         if (angleWithUp > 85f) multiplier *= 1.2f;
         float currentSpeed = incomingVelocity.magnitude;
         return reflection.normalized * (currentSpeed * multiplier);
+    }*/
+    private Vector3 CalculateBounceVelocity(Vector3 incomingVelocity, Vector3 normal)
+    {
+        return bounceStrategy.CalculateBounce(incomingVelocity, normal);
     }
 
     // Trajectory prediction and line draw

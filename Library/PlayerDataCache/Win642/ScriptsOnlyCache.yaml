@@ -1,19 +1,32 @@
 ScriptsOnlyBuild:
   usedScripts:
-    Assembly-CSharp-Editor.dll:
-    - ReadmeEditor
     Assembly-CSharp.dll:
     - CameraController
+    - Enemy
+    - InitialSpawn
+    - MapBuilder
+    - MenuController
     - PlayerController
-    - Readme
     - Rotator
+    - ScoreHandler
+    - TurnDisplay
+    - VortexHole
     Unity.InputSystem.dll:
     - UnityEngine.InputSystem.InputActionAsset
     - UnityEngine.InputSystem.InputActionReference
     - UnityEngine.InputSystem.InputSettings
     - UnityEngine.InputSystem.InputSystemObject
+    - UnityEngine.InputSystem.PlayerInput
     - UnityEngine.InputSystem.RemoteInputPlayerConnection
     - UnityEngine.InputSystem.UI.InputSystemUIInputModule
+    Unity.Netcode.Editor.dll:
+    - Unity.Netcode.Editor.Configuration.NetcodeForGameObjectsProjectSettings
+    Unity.Netcode.Runtime.dll:
+    - Unity.Netcode.Components.NetworkTransform
+    - Unity.Netcode.NetworkObject
+    - Unity.Netcode.NetworkPrefabsList
+    Unity.PlasticSCM.Editor.dll:
+    - Unity.PlasticSCM.Editor.PlasticWindow
     Unity.RenderPipelines.Core.Runtime:
     - UnityEngine.Rendering.UI.DebugUIHandlerBitField
     - UnityEngine.Rendering.UI.DebugUIHandlerButton
@@ -89,6 +102,10 @@ ScriptsOnlyBuild:
     - TMPro.TMP_StyleSheet
     Unity.TextMeshPro.dll:
     - TMPro.TMP_FontAsset
+    - TMPro.TMP_Settings
+    - TMPro.TMP_SpriteAsset
+    - TMPro.TMP_StyleSheet
+    - TMPro.TextMeshProUGUI
     UnityEditor.TestRunner.dll:
     - UnityEditor.TestTools.TestRunner.Api.CallbacksHolder
     - UnityEditor.TestTools.TestRunner.CommandLineTest.RunData
@@ -111,8 +128,16 @@ ScriptsOnlyBuild:
     - UnityEngine.UI.VerticalLayoutGroup
     UnityEngine.UI.dll:
     - UnityEngine.EventSystems.EventSystem
+    - UnityEngine.UI.Button
     - UnityEngine.UI.CanvasScaler
+    - UnityEngine.UI.ContentSizeFitter
     - UnityEngine.UI.GraphicRaycaster
+    - UnityEngine.UI.Image
+    - UnityEngine.UI.Mask
+    - UnityEngine.UI.RawImage
+    - UnityEngine.UI.RectMask2D
+    - UnityEngine.UI.ScrollRect
+    - UnityEngine.UI.Scrollbar
     - UnityEngine.UI.Text
   serializedClasses:
     Unity.InputSystem:
@@ -121,6 +146,9 @@ ScriptsOnlyBuild:
     - UnityEngine.InputSystem.InputBinding
     - UnityEngine.InputSystem.InputControlScheme
     - UnityEngine.InputSystem.InputControlScheme/DeviceRequirement
+    - UnityEngine.InputSystem.PlayerInput/ControlsChangedEvent
+    - UnityEngine.InputSystem.PlayerInput/DeviceLostEvent
+    - UnityEngine.InputSystem.PlayerInput/DeviceRegainedEvent
     Unity.RenderPipelines.Core.Runtime:
     - UnityEngine.Rendering.APVLeakReductionModeParameter
     - UnityEngine.Rendering.BoolParameter
@@ -195,6 +223,7 @@ ScriptsOnlyBuild:
     - TMPro.TMP_SpriteCharacter
     - TMPro.TMP_SpriteGlyph
     - TMPro.TMP_Style
+    - TMPro.VertexGradient
     UnityEngine.CoreModule:
     - UnityEngine.Bounds
     - UnityEngine.Events.ArgumentCache
@@ -224,6 +253,18 @@ ScriptsOnlyBuild:
     - UnityEngine.UI.SpriteState
     - UnityEngine.UI.Toggle/ToggleEvent
   methodsToPreserve:
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: QuitGame
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: ShowRules
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: TransitionScene
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: ReturnFromRules
   - assembly: Unity.RenderPipelines.Core.Runtime
     fullTypeName: UnityEngine.Rendering.UI.DebugUIHandlerButton
     methodName: OnAction
@@ -266,8 +307,203 @@ ScriptsOnlyBuild:
   - assembly: Unity.RenderPipelines.Core.Runtime
     fullTypeName: UnityEngine.Rendering.UI.DebugUIHandlerPanel
     methodName: ResetDebugManager
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: Pause
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: TransitionScene
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: UnPause
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: UnPause
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: TransitionScene
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: Pause
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: Option2Button
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: Option3Button
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: Pause
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: TransitionScene
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: UnPause
+  - assembly: Assembly-CSharp
+    fullTypeName: MenuController
+    methodName: Option1Button
   sceneClasses:
-    Assets/Scenes/SampleScene.unity:
+    Assets/Scenes/MainMenu.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 49
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 108
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 31288}
+    - Class: 114
+      Script: {instanceID: 31458}
+    - Class: 114
+      Script: {instanceID: 31724}
+    - Class: 114
+      Script: {instanceID: 31770}
+    - Class: 114
+      Script: {instanceID: 31964}
+    - Class: 114
+      Script: {instanceID: 32118}
+    - Class: 114
+      Script: {instanceID: 32250}
+    - Class: 114
+      Script: {instanceID: 32466}
+    - Class: 114
+      Script: {instanceID: 32614}
+    - Class: 114
+      Script: {instanceID: 32872}
+    - Class: 114
+      Script: {instanceID: 33102}
+    - Class: 114
+      Script: {instanceID: 33464}
+    - Class: 114
+      Script: {instanceID: 33518}
+    - Class: 114
+      Script: {instanceID: 33678}
+    - Class: 114
+      Script: {instanceID: 33914}
+    - Class: 114
+      Script: {instanceID: 34014}
+    - Class: 114
+      Script: {instanceID: 34056}
+    - Class: 114
+      Script: {instanceID: 34112}
+    - Class: 114
+      Script: {instanceID: 34146}
+    - Class: 114
+      Script: {instanceID: 34180}
+    - Class: 114
+      Script: {instanceID: 35078}
+    - Class: 114
+      Script: {instanceID: 35394}
+    - Class: 114
+      Script: {instanceID: 35406}
+    - Class: 114
+      Script: {instanceID: 36162}
+    - Class: 114
+      Script: {instanceID: 36202}
+    - Class: 114
+      Script: {instanceID: 36492}
+    - Class: 114
+      Script: {instanceID: 36592}
+    - Class: 114
+      Script: {instanceID: 36658}
+    - Class: 114
+      Script: {instanceID: 36736}
+    - Class: 114
+      Script: {instanceID: 36826}
+    - Class: 114
+      Script: {instanceID: 36942}
+    - Class: 114
+      Script: {instanceID: 37194}
+    - Class: 114
+      Script: {instanceID: 37574}
+    - Class: 114
+      Script: {instanceID: 37758}
+    - Class: 114
+      Script: {instanceID: 37856}
+    - Class: 114
+      Script: {instanceID: 37858}
+    - Class: 114
+      Script: {instanceID: 38116}
+    - Class: 114
+      Script: {instanceID: 38882}
+    - Class: 114
+      Script: {instanceID: 38926}
+    - Class: 114
+      Script: {instanceID: 39468}
+    - Class: 114
+      Script: {instanceID: 39490}
+    - Class: 114
+      Script: {instanceID: 40530}
+    - Class: 114
+      Script: {instanceID: 40962}
+    - Class: 114
+      Script: {instanceID: 41020}
+    - Class: 114
+      Script: {instanceID: 41310}
+    - Class: 114
+      Script: {instanceID: 41390}
+    - Class: 114
+      Script: {instanceID: 41492}
+    - Class: 114
+      Script: {instanceID: 41940}
+    - Class: 114
+      Script: {instanceID: 42056}
+    - Class: 114
+      Script: {instanceID: 42058}
+    - Class: 114
+      Script: {instanceID: 42074}
+    - Class: 114
+      Script: {instanceID: 42172}
+    - Class: 114
+      Script: {instanceID: 42316}
+    - Class: 114
+      Script: {instanceID: 42404}
+    - Class: 114
+      Script: {instanceID: 42434}
+    - Class: 114
+      Script: {instanceID: 42598}
+    - Class: 114
+      Script: {instanceID: 42846}
+    - Class: 114
+      Script: {instanceID: 42936}
+    - Class: 114
+      Script: {instanceID: 43172}
+    - Class: 114
+      Script: {instanceID: 43358}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 128
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 213
+      Script: {instanceID: 0}
+    - Class: 222
+      Script: {instanceID: 0}
+    - Class: 223
+      Script: {instanceID: 0}
+    - Class: 224
+      Script: {instanceID: 0}
+    Assets/Scenes/MiniGame.unity:
     - Class: 1
       Script: {instanceID: 0}
     - Class: 4
@@ -286,8 +522,6 @@ ScriptsOnlyBuild:
       Script: {instanceID: 0}
     - Class: 48
       Script: {instanceID: 0}
-    - Class: 49
-      Script: {instanceID: 0}
     - Class: 54
       Script: {instanceID: 0}
     - Class: 64
@@ -296,6 +530,10 @@ ScriptsOnlyBuild:
       Script: {instanceID: 0}
     - Class: 81
       Script: {instanceID: 0}
+    - Class: 82
+      Script: {instanceID: 0}
+    - Class: 83
+      Script: {instanceID: 0}
     - Class: 89
       Script: {instanceID: 0}
     - Class: 104
@@ -303,142 +541,284 @@ ScriptsOnlyBuild:
     - Class: 108
       Script: {instanceID: 0}
     - Class: 114
-      Script: {instanceID: 30282}
+      Script: {instanceID: 31288}
     - Class: 114
-      Script: {instanceID: 30522}
+      Script: {instanceID: 31770}
     - Class: 114
-      Script: {instanceID: 30566}
+      Script: {instanceID: 32004}
     - Class: 114
-      Script: {instanceID: 30742}
+      Script: {instanceID: 32188}
     - Class: 114
-      Script: {instanceID: 30890}
+      Script: {instanceID: 32370}
     - Class: 114
-      Script: {instanceID: 30948}
+      Script: {instanceID: 32614}
     - Class: 114
-      Script: {instanceID: 31004}
+      Script: {instanceID: 32954}
     - Class: 114
-      Script: {instanceID: 31106}
+      Script: {instanceID: 33080}
     - Class: 114
-      Script: {instanceID: 31198}
+      Script: {instanceID: 33102}
     - Class: 114
-      Script: {instanceID: 31334}
+      Script: {instanceID: 33518}
     - Class: 114
-      Script: {instanceID: 31584}
+      Script: {instanceID: 33582}
     - Class: 114
-      Script: {instanceID: 31658}
+      Script: {instanceID: 35394}
     - Class: 114
-      Script: {instanceID: 31768}
+      Script: {instanceID: 36104}
     - Class: 114
-      Script: {instanceID: 31788}
+      Script: {instanceID: 36492}
     - Class: 114
-      Script: {instanceID: 32126}
+      Script: {instanceID: 36624}
     - Class: 114
-      Script: {instanceID: 32180}
+      Script: {instanceID: 37194}
     - Class: 114
-      Script: {instanceID: 32244}
+      Script: {instanceID: 38116}
     - Class: 114
-      Script: {instanceID: 32330}
+      Script: {instanceID: 38204}
     - Class: 114
-      Script: {instanceID: 32548}
+      Script: {instanceID: 39340}
     - Class: 114
-      Script: {instanceID: 32634}
+      Script: {instanceID: 39468}
     - Class: 114
-      Script: {instanceID: 32670}
+      Script: {instanceID: 39510}
     - Class: 114
-      Script: {instanceID: 32724}
+      Script: {instanceID: 40696}
     - Class: 114
-      Script: {instanceID: 32756}
+      Script: {instanceID: 41032}
     - Class: 114
-      Script: {instanceID: 32788}
+      Script: {instanceID: 41390}
     - Class: 114
-      Script: {instanceID: 33610}
+      Script: {instanceID: 42058}
     - Class: 114
-      Script: {instanceID: 33906}
+      Script: {instanceID: 42172}
     - Class: 114
-      Script: {instanceID: 33918}
+      Script: {instanceID: 42716}
     - Class: 114
-      Script: {instanceID: 34542}
+      Script: {instanceID: 42936}
     - Class: 114
-      Script: {instanceID: 34598}
-    - Class: 114
-      Script: {instanceID: 34636}
-    - Class: 114
-      Script: {instanceID: 34898}
-    - Class: 114
-      Script: {instanceID: 34988}
-    - Class: 114
-      Script: {instanceID: 35020}
-    - Class: 114
-      Script: {instanceID: 35050}
-    - Class: 114
-      Script: {instanceID: 35124}
-    - Class: 114
-      Script: {instanceID: 35204}
-    - Class: 114
-      Script: {instanceID: 35310}
-    - Class: 114
-      Script: {instanceID: 35888}
-    - Class: 114
-      Script: {instanceID: 36062}
-    - Class: 114
-      Script: {instanceID: 36156}
-    - Class: 114
-      Script: {instanceID: 36158}
-    - Class: 114
-      Script: {instanceID: 36402}
-    - Class: 114
-      Script: {instanceID: 37110}
-    - Class: 114
-      Script: {instanceID: 37524}
-    - Class: 114
-      Script: {instanceID: 37642}
-    - Class: 114
-      Script: {instanceID: 37664}
-    - Class: 114
-      Script: {instanceID: 38608}
-    - Class: 114
-      Script: {instanceID: 39010}
-    - Class: 114
-      Script: {instanceID: 39062}
-    - Class: 114
-      Script: {instanceID: 39328}
-    - Class: 114
-      Script: {instanceID: 39402}
-    - Class: 114
-      Script: {instanceID: 39490}
-    - Class: 114
-      Script: {instanceID: 39898}
-    - Class: 114
-      Script: {instanceID: 40008}
-    - Class: 114
-      Script: {instanceID: 40010}
-    - Class: 114
-      Script: {instanceID: 40026}
-    - Class: 114
-      Script: {instanceID: 40110}
-    - Class: 114
-      Script: {instanceID: 40244}
-    - Class: 114
-      Script: {instanceID: 40328}
-    - Class: 114
-      Script: {instanceID: 40356}
-    - Class: 114
-      Script: {instanceID: 40504}
-    - Class: 114
-      Script: {instanceID: 40616}
-    - Class: 114
-      Script: {instanceID: 40742}
-    - Class: 114
-      Script: {instanceID: 40824}
-    - Class: 114
-      Script: {instanceID: 41036}
-    - Class: 114
-      Script: {instanceID: 41202}
+      Script: {instanceID: 43106}
     - Class: 115
+      Script: {instanceID: 0}
+    - Class: 120
       Script: {instanceID: 0}
     - Class: 128
       Script: {instanceID: 0}
+    - Class: 134
+      Script: {instanceID: 0}
     - Class: 135
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 213
+      Script: {instanceID: 0}
+    - Class: 222
+      Script: {instanceID: 0}
+    - Class: 223
+      Script: {instanceID: 0}
+    - Class: 224
+      Script: {instanceID: 0}
+    Assets/Scenes/Track 1.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 43
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 54
+      Script: {instanceID: 0}
+    - Class: 64
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 82
+      Script: {instanceID: 0}
+    - Class: 83
+      Script: {instanceID: 0}
+    - Class: 84
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 108
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 31288}
+    - Class: 114
+      Script: {instanceID: 31770}
+    - Class: 114
+      Script: {instanceID: 32004}
+    - Class: 114
+      Script: {instanceID: 32614}
+    - Class: 114
+      Script: {instanceID: 32954}
+    - Class: 114
+      Script: {instanceID: 33080}
+    - Class: 114
+      Script: {instanceID: 33102}
+    - Class: 114
+      Script: {instanceID: 33296}
+    - Class: 114
+      Script: {instanceID: 33518}
+    - Class: 114
+      Script: {instanceID: 33720}
+    - Class: 114
+      Script: {instanceID: 35394}
+    - Class: 114
+      Script: {instanceID: 36426}
+    - Class: 114
+      Script: {instanceID: 36492}
+    - Class: 114
+      Script: {instanceID: 37194}
+    - Class: 114
+      Script: {instanceID: 38116}
+    - Class: 114
+      Script: {instanceID: 39468}
+    - Class: 114
+      Script: {instanceID: 39510}
+    - Class: 114
+      Script: {instanceID: 40696}
+    - Class: 114
+      Script: {instanceID: 41032}
+    - Class: 114
+      Script: {instanceID: 41390}
+    - Class: 114
+      Script: {instanceID: 42058}
+    - Class: 114
+      Script: {instanceID: 42172}
+    - Class: 114
+      Script: {instanceID: 42372}
+    - Class: 114
+      Script: {instanceID: 42716}
+    - Class: 114
+      Script: {instanceID: 42936}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 120
+      Script: {instanceID: 0}
+    - Class: 128
+      Script: {instanceID: 0}
+    - Class: 134
+      Script: {instanceID: 0}
+    - Class: 135
+      Script: {instanceID: 0}
+    - Class: 136
+      Script: {instanceID: 0}
+    - Class: 157
+      Script: {instanceID: 0}
+    - Class: 196
+      Script: {instanceID: 0}
+    - Class: 213
+      Script: {instanceID: 0}
+    - Class: 222
+      Script: {instanceID: 0}
+    - Class: 223
+      Script: {instanceID: 0}
+    - Class: 224
+      Script: {instanceID: 0}
+    Assets/Scenes/Track.unity:
+    - Class: 1
+      Script: {instanceID: 0}
+    - Class: 4
+      Script: {instanceID: 0}
+    - Class: 20
+      Script: {instanceID: 0}
+    - Class: 21
+      Script: {instanceID: 0}
+    - Class: 23
+      Script: {instanceID: 0}
+    - Class: 28
+      Script: {instanceID: 0}
+    - Class: 33
+      Script: {instanceID: 0}
+    - Class: 43
+      Script: {instanceID: 0}
+    - Class: 48
+      Script: {instanceID: 0}
+    - Class: 54
+      Script: {instanceID: 0}
+    - Class: 64
+      Script: {instanceID: 0}
+    - Class: 81
+      Script: {instanceID: 0}
+    - Class: 82
+      Script: {instanceID: 0}
+    - Class: 83
+      Script: {instanceID: 0}
+    - Class: 89
+      Script: {instanceID: 0}
+    - Class: 104
+      Script: {instanceID: 0}
+    - Class: 108
+      Script: {instanceID: 0}
+    - Class: 114
+      Script: {instanceID: 31288}
+    - Class: 114
+      Script: {instanceID: 31770}
+    - Class: 114
+      Script: {instanceID: 32004}
+    - Class: 114
+      Script: {instanceID: 32614}
+    - Class: 114
+      Script: {instanceID: 32954}
+    - Class: 114
+      Script: {instanceID: 33102}
+    - Class: 114
+      Script: {instanceID: 33296}
+    - Class: 114
+      Script: {instanceID: 33518}
+    - Class: 114
+      Script: {instanceID: 35394}
+    - Class: 114
+      Script: {instanceID: 36492}
+    - Class: 114
+      Script: {instanceID: 37194}
+    - Class: 114
+      Script: {instanceID: 38116}
+    - Class: 114
+      Script: {instanceID: 39468}
+    - Class: 114
+      Script: {instanceID: 39510}
+    - Class: 114
+      Script: {instanceID: 40696}
+    - Class: 114
+      Script: {instanceID: 41032}
+    - Class: 114
+      Script: {instanceID: 41390}
+    - Class: 114
+      Script: {instanceID: 42058}
+    - Class: 114
+      Script: {instanceID: 42172}
+    - Class: 114
+      Script: {instanceID: 42716}
+    - Class: 114
+      Script: {instanceID: 42936}
+    - Class: 115
+      Script: {instanceID: 0}
+    - Class: 120
+      Script: {instanceID: 0}
+    - Class: 128
+      Script: {instanceID: 0}
+    - Class: 134
+      Script: {instanceID: 0}
+    - Class: 135
+      Script: {instanceID: 0}
+    - Class: 136
       Script: {instanceID: 0}
     - Class: 157
       Script: {instanceID: 0}
@@ -521,6 +901,12 @@ ScriptsOnlyBuild:
     className: TMP_SubMeshUI
   - hash:
       serializedVersion: 2
+      Hash: 80a72b656b55a7a1fc92e1a02151ea22
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: ScreenSpaceReflections
+  - hash:
+      serializedVersion: 2
       Hash: 0370b9f95798139b666659c7e1be6147
     assemblyName: Unity.InputSystem
     namespaceName: UnityEngine.InputSystem.UI
@@ -573,6 +959,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.TextMeshPro
     namespaceName: TMPro
     className: TMP_Settings
+  - hash:
+      serializedVersion: 2
+      Hash: f18e7fd76a205efc3dced19814a52187
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: InitialSpawn
   - hash:
       serializedVersion: 2
       Hash: db9b308769d19e1f9e161df0392c23ca
@@ -671,6 +1063,12 @@ ScriptsOnlyBuild:
     className: Slider
   - hash:
       serializedVersion: 2
+      Hash: 4ea1bf258a208f00f70cf744bd7e56ce
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: Vignette
+  - hash:
+      serializedVersion: 2
       Hash: ef19274111491b6b8bcc6fd227f656f5
     assemblyName: Unity.RenderPipelines.Core.Runtime
     namespaceName: UnityEngine.Rendering.UI
@@ -737,13 +1135,19 @@ ScriptsOnlyBuild:
     className: HorizontalLayoutGroup
   - hash:
       serializedVersion: 2
+      Hash: c65fb8f721cc4462e7a642974c37d3c0
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: DepthOfField
+  - hash:
+      serializedVersion: 2
       Hash: de8e34fffe62b77ca47bae273d0414ba
     assemblyName: Unity.RenderPipelines.Core.Runtime
     namespaceName: UnityEngine.Rendering
     className: ObsoleteProbeVolumeAsset
   - hash:
       serializedVersion: 2
-      Hash: 17cdf856d44d83cec2511485836dd2ec
+      Hash: 44fb400c5841ff2125e41fc2db32c4b2
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: CameraController
@@ -795,6 +1199,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
     className: UnityOnMouseUpAsButtonMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: eaac8f73f405a5782bd949e586d57b48
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: VortexHole
   - hash:
       serializedVersion: 2
       Hash: 9104447b683bf70406fa01f12ecb564a
@@ -881,6 +1291,12 @@ ScriptsOnlyBuild:
     className: DownloadableSample
   - hash:
       serializedVersion: 2
+      Hash: 2d232a6ba158646f1543e8c7bf94d2cd
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: TurnDisplay
+  - hash:
+      serializedVersion: 2
       Hash: afb7b65d28d5a7423e69a1b076be0064
     assemblyName: UnityEngine.UI
     namespaceName: UnityEngine.UI
@@ -899,6 +1315,12 @@ ScriptsOnlyBuild:
     className: StateMachine
   - hash:
       serializedVersion: 2
+      Hash: 672cd01ec54dbb8ec56d40e1917be34a
+    assemblyName: Unity.Netcode.Runtime
+    namespaceName: Unity.Netcode.Transports.UTP
+    className: UnityTransport
+  - hash:
+      serializedVersion: 2
       Hash: 3b5263a98bcc71d9a9d1d78a31b34ced
     assemblyName: Unity.TextMeshPro
     namespaceName: TMPro
@@ -909,6 +1331,12 @@ ScriptsOnlyBuild:
     assemblyName: UnityEngine.UI
     namespaceName: UnityEngine.UI
     className: ContentSizeFitter
+  - hash:
+      serializedVersion: 2
+      Hash: 110aa327d5a5138dcfcbacb388ae0acc
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: PostProcessEffectSettings
   - hash:
       serializedVersion: 2
       Hash: 0f6b6107168e347e854c0107aa8cb9fb
@@ -995,6 +1423,12 @@ ScriptsOnlyBuild:
     className: MacroScriptableObject
   - hash:
       serializedVersion: 2
+      Hash: 246af38305cd3e613460cb6f859a6337
+    assemblyName: Unity.Netcode.Runtime
+    namespaceName: Unity.Netcode.Components
+    className: NetworkAnimator
+  - hash:
+      serializedVersion: 2
       Hash: 4f353524ce6564e40764f1ea080b2d85
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -1017,6 +1451,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.Timeline
     namespaceName: UnityEngine.Timeline
     className: SignalAsset
+  - hash:
+      serializedVersion: 2
+      Hash: dda83e2ed161157731c3ed1e896e9747
+    assemblyName: Unity.Netcode.Runtime
+    namespaceName: Unity.Netcode.Components
+    className: NetworkRigidbody2D
   - hash:
       serializedVersion: 2
       Hash: f295412bc00b58b9095a71e9764cc886
@@ -1163,6 +1603,12 @@ ScriptsOnlyBuild:
     className: Benchmark02
   - hash:
       serializedVersion: 2
+      Hash: 5ba06da96b89cac36dea64098dbb3061
+    assemblyName: Unity.Netcode.Runtime
+    namespaceName: Unity.Netcode.Components
+    className: NetworkRigidbody
+  - hash:
+      serializedVersion: 2
       Hash: 3074afe1b03a0fb081e176a4ef1b9d09
     assemblyName: Unity.InputSystem
     namespaceName: UnityEngine.InputSystem.Editor
@@ -1233,6 +1679,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.RenderPipelines.Core.Runtime
     namespaceName: UnityEngine.Rendering
     className: FreeCamera
+  - hash:
+      serializedVersion: 2
+      Hash: 424074d3010ce4ec3d155fbdba52a3b3
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: Grain
   - hash:
       serializedVersion: 2
       Hash: 8703b6ae2b0eefd9dafbc44d8d333fb1
@@ -1319,6 +1771,18 @@ ScriptsOnlyBuild:
     className: UnityOnCollisionExitMessageListener
   - hash:
       serializedVersion: 2
+      Hash: 2fd42819c69acefd80a2bbcd49cbe8cf
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: PostProcessProfile
+  - hash:
+      serializedVersion: 2
+      Hash: 429ce0b58f9d2275bbc4ed740bee78ec
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: PostProcessDebug
+  - hash:
+      serializedVersion: 2
       Hash: 9fb1c3ab48b256d508ecddd967f98652
     assemblyName: Assembly-CSharp
     namespaceName: TMPro.Examples
@@ -1361,6 +1825,12 @@ ScriptsOnlyBuild:
     className: TMP_SubMesh
   - hash:
       serializedVersion: 2
+      Hash: f27056944d196336bce919a39c79f1a9
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MenuController
+  - hash:
+      serializedVersion: 2
       Hash: 0f5a086d4d028363983ba6ca30a01397
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -1383,6 +1853,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.RenderPipelines.Universal.Runtime
     namespaceName: UnityEngine.Rendering.Universal
     className: ForwardRendererData
+  - hash:
+      serializedVersion: 2
+      Hash: ef39134ba89ab397bae8987429f18c6a
+    assemblyName: Unity.Netcode.Runtime
+    namespaceName: Unity.Netcode.Components
+    className: RigidbodyContactEventManager
   - hash:
       serializedVersion: 2
       Hash: a90f6a00b23520788be7d89ee3b0773d
@@ -1433,6 +1909,12 @@ ScriptsOnlyBuild:
     className: UnityOnSubmitMessageListener
   - hash:
       serializedVersion: 2
+      Hash: fb91b0f531b5adecb53c856ab1c2f0aa
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: LensDistortion
+  - hash:
+      serializedVersion: 2
       Hash: 5a4aa2850fe11587f47e34c270c7fd22
     assemblyName: UnityEngine.UI
     namespaceName: UnityEngine.UI
@@ -1449,6 +1931,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
     className: UnityOnControllerColliderHitMessageListener
+  - hash:
+      serializedVersion: 2
+      Hash: dcf09bd0c10fdebbdd02b722d24cbfe3
+    assemblyName: Unity.Netcode.Runtime
+    namespaceName: Unity.Netcode
+    className: NetworkObject
   - hash:
       serializedVersion: 2
       Hash: 1ce63d97d1ca25cba2d91d5f32fd5f79
@@ -1577,6 +2065,12 @@ ScriptsOnlyBuild:
     className: UnityOnCancelMessageListener
   - hash:
       serializedVersion: 2
+      Hash: b6792907b61f32faaf3e23f55e750107
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: PostProcessResources
+  - hash:
+      serializedVersion: 2
       Hash: 415316b9bbc4e339c901a46503e2790b
     assemblyName: Unity.RenderPipelines.Core.Runtime
     namespaceName: UnityEngine.Rendering
@@ -1613,6 +2107,12 @@ ScriptsOnlyBuild:
     className: SkewTextExample
   - hash:
       serializedVersion: 2
+      Hash: e9bfee93ebf3a7afacd9b5a36a892fc0
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: AutoExposure
+  - hash:
+      serializedVersion: 2
       Hash: d7c8092511063e0dae8106bfc8ed63dd
     assemblyName: Unity.VisualScripting.Core
     namespaceName: Unity.VisualScripting
@@ -1629,6 +2129,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.Timeline
     namespaceName: UnityEngine.Timeline
     className: ActivationPlayableAsset
+  - hash:
+      serializedVersion: 2
+      Hash: 76aa43cc6adae8454a66255a8113266d
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: AmbientOcclusion
   - hash:
       serializedVersion: 2
       Hash: ec6cf673540b2d4e42c612611eeafe4d
@@ -1679,6 +2185,12 @@ ScriptsOnlyBuild:
     className: ControlTrack
   - hash:
       serializedVersion: 2
+      Hash: cdbf629ac32f9205d78041dd435d1f6e
+    assemblyName: Unity.Netcode.Runtime
+    namespaceName: Unity.Netcode.Transports.UTP
+    className: SecretsLoaderHelper
+  - hash:
+      serializedVersion: 2
       Hash: b810dfd26c061161a980f9a956f9a116
     assemblyName: Unity.RenderPipelines.Universal.Runtime
     namespaceName: UnityEngine.Rendering.Universal
@@ -1697,6 +2209,12 @@ ScriptsOnlyBuild:
     className: ShadowsMidtonesHighlights
   - hash:
       serializedVersion: 2
+      Hash: fab6bbba359446a75b28d3c1a4cccc4a
+    assemblyName: Unity.Netcode.Runtime
+    namespaceName: Unity.Netcode
+    className: NetworkPrefabsList
+  - hash:
+      serializedVersion: 2
       Hash: 049f6aa84fe1cb5359c9338e96d0b07e
     assemblyName: Unity.RenderPipelines.Core.Runtime
     namespaceName: UnityEngine.Rendering.UI
@@ -1713,6 +2231,12 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp
     namespaceName: TMPro.Examples
     className: TMP_FrameRateCounter
+  - hash:
+      serializedVersion: 2
+      Hash: 10a30b8e67dc45fac36dfb87b39b754f
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: ScoreHandler
   - hash:
       serializedVersion: 2
       Hash: ad49e20f31ed572e586aa8bbaafb591b
@@ -1791,6 +2315,12 @@ ScriptsOnlyBuild:
     assemblyName: Unity.RenderPipelines.Core.Runtime
     namespaceName: UnityEngine.Rendering.UI
     className: DebugUIHandlerBitField
+  - hash:
+      serializedVersion: 2
+      Hash: 8ee0997fbb6eea940d08481c3e2d5a13
+    assemblyName: Unity.Netcode.Runtime
+    namespaceName: Unity.Netcode.Components
+    className: NetworkTransform
   - hash:
       serializedVersion: 2
       Hash: d2ecd94550edf1b56aff07b1f4e41c57
@@ -1875,6 +2405,12 @@ ScriptsOnlyBuild:
     assemblyName: Assembly-CSharp
     namespaceName: TMPro.Examples
     className: TMPro_InstructionOverlay
+  - hash:
+      serializedVersion: 2
+      Hash: fd0e2929c1744906ab22a1b898a64044
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: LineForce
   - hash:
       serializedVersion: 2
       Hash: 191cd500c627cd6682ef6f70b8e47f2c
@@ -2015,6 +2551,12 @@ ScriptsOnlyBuild:
     className: DebugUIHandlerVector2
   - hash:
       serializedVersion: 2
+      Hash: 12fbeb9d209e32706769d75dd4486f0d
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: MapBuilder
+  - hash:
+      serializedVersion: 2
       Hash: 2541c03d117382d4ebbe0bb0775dd2dc
     assemblyName: Unity.RenderPipelines.Core.Runtime
     namespaceName: UnityEngine.Rendering.UI
@@ -2039,16 +2581,34 @@ ScriptsOnlyBuild:
     className: UnityOnJointBreak2DMessageListener
   - hash:
       serializedVersion: 2
+      Hash: 9f92e751d2286296361a1d06b9e90c1e
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: MotionBlur
+  - hash:
+      serializedVersion: 2
       Hash: a75a568ce902366f4e82fc98ca6108f5
     assemblyName: Assembly-CSharp
     namespaceName: TMPro.Examples
     className: TMP_ExampleScript_01
   - hash:
       serializedVersion: 2
+      Hash: ffaaa6b08bc8a8928411e8e402432358
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: PostProcessVolume
+  - hash:
+      serializedVersion: 2
       Hash: cde402e184a6ab530144506bc9d6a0af
     assemblyName: Unity.RenderPipelines.Core.Runtime
     namespaceName: UnityEngine.Rendering.UI
     className: DebugUIHandlerVector4
+  - hash:
+      serializedVersion: 2
+      Hash: 5db4a2370df3d3f6e391492ece620216
+    assemblyName: Unity.Netcode.Runtime
+    namespaceName: Unity.Netcode
+    className: NetworkManager
   - hash:
       serializedVersion: 2
       Hash: c4ae0ec287bc3cde0bc98e1a65f9cef7
@@ -2069,7 +2629,7 @@ ScriptsOnlyBuild:
     className: UnityOnCollisionStayMessageListener
   - hash:
       serializedVersion: 2
-      Hash: b8f9213d29b51ed3e6cd0366f0cc4df7
+      Hash: 0099e9d8d0d8f2ce898ba0a809dff054
     assemblyName: Assembly-CSharp
     namespaceName: 
     className: PlayerController
@@ -2087,6 +2647,12 @@ ScriptsOnlyBuild:
     className: Mask
   - hash:
       serializedVersion: 2
+      Hash: 4542604a6a056bcd3a25a37fbcb7b6ba
+    assemblyName: Unity.Netcode.Runtime
+    namespaceName: Unity.Netcode.Components
+    className: AnticipatedNetworkTransform
+  - hash:
+      serializedVersion: 2
       Hash: e6b258489c88376c5869946b2735e7e5
     assemblyName: Unity.TextMeshPro
     namespaceName: TMPro
@@ -2099,10 +2665,22 @@ ScriptsOnlyBuild:
     className: AudioPlayableAsset
   - hash:
       serializedVersion: 2
+      Hash: 4d714c6846dc4eee89d0e0a25eea3f8c
+    assemblyName: Assembly-CSharp
+    namespaceName: 
+    className: Enemy
+  - hash:
+      serializedVersion: 2
       Hash: b88e78b6860b6061b2c681ea9b80b6bf
     assemblyName: Unity.RenderPipelines.Core.Runtime
     namespaceName: UnityEngine.Rendering.UI
     className: DebugUIHandlerToggle
+  - hash:
+      serializedVersion: 2
+      Hash: fe111e830148f07e5735ebe7620f752e
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: ChromaticAberration
   - hash:
       serializedVersion: 2
       Hash: 1d830bc5cfaaf24301dffea2877f4bea
@@ -2147,6 +2725,12 @@ ScriptsOnlyBuild:
     className: UnityOnParticleCollisionMessageListener
   - hash:
       serializedVersion: 2
+      Hash: 0237607a3a697cf130c195c13cb63a88
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: ColorGrading
+  - hash:
+      serializedVersion: 2
       Hash: 502a0d788634601faaefeacfda55e23a
     assemblyName: Assembly-CSharp
     namespaceName: 
@@ -2159,10 +2743,22 @@ ScriptsOnlyBuild:
     className: UnityOnJointBreakMessageListener
   - hash:
       serializedVersion: 2
+      Hash: ff086b2fc4609f8b094e7c0435c6db0a
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: PostProcessLayer
+  - hash:
+      serializedVersion: 2
       Hash: a1ac4c50e55874de16eee3db71aa9784
     assemblyName: UnityEngine.UI
     namespaceName: UnityEngine.UI
     className: ToggleGroup
+  - hash:
+      serializedVersion: 2
+      Hash: b462ce9b96d7f3f3a8a18557fbf44071
+    assemblyName: Unity.Postprocessing.Runtime
+    namespaceName: UnityEngine.Rendering.PostProcessing
+    className: Bloom
   - hash:
       serializedVersion: 2
       Hash: b3eb5d73cd07eeee371bb1b136d026d6
@@ -2201,5 +2797,8 @@ ScriptsOnlyBuild:
     className: PlayableTrack
   platform: 19
   scenePathNames:
-  - Assets/Scenes/SampleScene.unity
+  - Assets/Scenes/MainMenu.unity
+  - Assets/Scenes/Track.unity
+  - Assets/Scenes/MiniGame.unity
+  - Assets/Scenes/Track 1.unity
   playerPath: "C:/Users/Felhaszn\xE1l\xF3/Desktop/nyomtat/My project (After cleanUp).exe"

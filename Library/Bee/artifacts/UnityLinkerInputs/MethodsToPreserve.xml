@@ -1,4 +1,24 @@
 <linker>
+	<assembly fullname="Assembly-CSharp" ignoreIfMissing="1">
+		<type fullname="MenuController">
+			<method name="Option1Button"/>
+			<method name="Option2Button"/>
+			<method name="Option3Button"/>
+			<method name="Pause"/>
+			<method name="Pause"/>
+			<method name="Pause"/>
+			<method name="QuitGame"/>
+			<method name="ReturnFromRules"/>
+			<method name="ShowRules"/>
+			<method name="TransitionScene"/>
+			<method name="TransitionScene"/>
+			<method name="TransitionScene"/>
+			<method name="TransitionScene"/>
+			<method name="UnPause"/>
+			<method name="UnPause"/>
+			<method name="UnPause"/>
+		</type>
+	</assembly>
 	<assembly fullname="Unity.RenderPipelines.Core.Runtime" ignoreIfMissing="1">
 		<type fullname="UnityEngine.Rendering.UI.DebugUIHandlerButton">
 			<method name="OnAction"/>
